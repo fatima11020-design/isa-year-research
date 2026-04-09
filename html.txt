@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تقرير اللؤلؤ البحريني - GitHub Style</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0d1117; /* لون خلفية قيت هاب */
+            color: #c9d1d9; /* لون النص */
+            line-height: 1.6;
+            padding: 40px;
+            max-width: 900px;
+            margin: auto;
+        }
+        .container {
+            background-color: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 6px;
+            padding: 30px;
+        }
+        h1 {
+            color: #58a6ff;
+            border-bottom: 1px solid #30363d;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #f0f6fc;
+            border-bottom: 1px solid #30363d;
+            padding-bottom: 8px;
+            margin-top: 30px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #30363d;
+            padding: 12px;
+            text-align: right;
+        }
+        th {
+            background-color: #21262d;
+            color: #58a6ff;
+        }
+        tr:nth-child(even) {
+            background-color: #0d1117;
+        }
+        .badge {
+            background-color: #238636;
+            color: white;
+            padding: 4px 8px;
+            border-radius: 12px;
+            font-size: 12px;
+        }
+        blockquote {
+            border-right: 4px solid #30363d;
+            padding-right: 15px;
+            color: #8b949e;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>📁 Project: Bahraini-Pearl-Heritage <span class="badge">Public</span></h1>
+    <blockquote>
+        تقرير استقصائي حول أهمية اللؤلؤ في تاريخ مملكة البحرين وأدوات الغوص التقليدية.
+    </blockquote>
+
+    <h2>⚓ أهمية اللؤلؤ البحريني قديماً</h2>
+    <p>كان اللؤلؤ يمثل الشريان الاقتصادي للمنطقة، وتكمن أهميته في:</p>
+    <ul>
+        <li><strong>الجودة الاستثنائية:</strong> تميزت البحرين بمواقع "الهيارات" التي تنتج ألمع اللآلئ عالمياً.</li>
+        <li><strong>المركزية التجارية:</strong> تحولت المنامة والمحرق إلى موانئ تجارية عالمية بفضل تجارة اللؤلؤ.</li>
+    </ul>
+
+    <h2>🛠 أدوات الغواص ووظائفها</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>الأداة</th>
+                <th>الوظيفة أثناء الغوص</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>الفطام</td>
+                <td>سد الأنف لمنع دخول الماء.</td>
+            </tr>
+            <tr>
+                <td>الديين</td>
+                <td>سلة تعليق المحار حول الرقبة.</td>
+            </tr>
+            <tr>
+                <td>الخبط</td>
+                <td>قفازات جلدية لحماية الأصابع.</td>
+            </tr>
+            <tr>
+                <td>الزيين واليدا</td>
+                <td>حبال النزول والصعود السريع.</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>🌊 انعكاس اللؤلؤ على التراث</h2>
+    <p>لم يترك اللؤلؤ أثراً مالياً فحسب، بل صاغ الشخصية البحرينية من خلال:</p>
+    <ul>
+        <li><strong>الفنون:</strong> مثل فن "الفجري" الأصيل.</li>
+        <li><strong>العمارة:</strong> بناء الأحياء العريقة التي لا تزال شاهدة على عصر اللؤلؤ.</li>
+    </ul>
+
+    <hr style="border: 0; border-top: 1px solid #30363d; margin-top: 40px;">
+    <p style="text-align: center; color: #8b949e;">تم إعداد التقرير بنظام Markdown للمهام البحثية 🇧🇭</p>
+</div>
+
+</body>
+</html>
